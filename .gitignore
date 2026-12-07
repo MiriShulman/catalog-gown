@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# Build outputs
+dist/
+build/
+
+# Uploaded files and user data
+server/uploads/
+uploads/
+
+# Local databases and caches
+*.db
+*.sqlite
+.cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Sensitive tokens and backup files
+server/token.backup.json
+server/*.backup.js
+server/*.backup
+server/server.before-*.js
+
+# Generated catalog files
+server/catalog-files/
